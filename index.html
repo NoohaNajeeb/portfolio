@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nooha Najeeb — Computer Science Student & Aspiring Developer</title>
+  <meta name="description" content="Personal portfolio of Nooha Najeeb, First-Year B.Tech Computer Science & Engineering student at Amal Jyothi College of Engineering. Dream. Discover. Develop." />
+
+  <!-- Google Fonts: Space Grotesk, Sora, Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Animated Particles Canvas -->
+  <canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+  <!-- Floating Pastel Gradient Orbs -->
+  <div class="ambient-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="orb orb-4"></div>
+  </div>
+
+  <!-- Sticky Glass Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" aria-label="Nooha Najeeb Home">
+        <span class="logo-badge">NN</span>
+        <span class="logo-text">Nooha Najeeb</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active" data-section="home">Home</a>
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#education" class="nav-link" data-section="education">Education</a>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+        <a href="#achievements" class="nav-link" data-section="achievements">Achievements</a>
+        <a href="#goals" class="nav-link" data-section="goals">Goals</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="pulse-dot"></span>
+            <span>B.Tech CSE · First Year · Amal Jyothi College of Engineering</span>
+          </div>
+
+          <p class="hero-tagline">Dream. Discover. Develop.</p>
+
+          <h1 class="hero-title">
+            <span class="reveal-text">NOOHA</span>
+            <span class="reveal-text gradient-text">NAJEEB</span>
+          </h1>
+
+          <div class="typing-wrapper" aria-live="polite">
+            <span class="typing-prefix">&gt;_</span>
+            <span id="typing-text" class="typing-text"></span>
+            <span class="typing-cursor">|</span>
+          </div>
+
+          <p class="hero-intro">
+            Hey, I'm Nooha Najeeb — a curious mind exploring the world of technology, turning ideas into reality and building my journey one line of code at a time.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore My Work</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="#about" class="btn btn-secondary">Know More About Me</a>
+            <a href="#contact" class="btn btn-ghost">Let's Connect</a>
+          </div>
+
+          <div class="hero-socials">
+            <!-- Editable social links -->
+            <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="GitHub Profile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LinkedIn Profile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://instagram.com/your-handle" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Instagram Profile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              <span>Instagram</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="profile-frame glass-card">
+            <div class="profile-glow"></div>
+            <div class="profile-placeholder">
+              <!-- Replace with your actual profile photo <img src="assets/profile.jpg" alt="Nooha Najeeb" /> -->
+              <div class="avatar-monogram">NN</div>
+              <p class="placeholder-note">Profile Photo Placeholder</p>
+            </div>
+
+            <!-- Decorative 3D-style floating code chips -->
+            <div class="floating-chip chip-1 glass-card">
+              <span class="chip-dot mint"></span>
+              <code>&lt;code /&gt;</code>
+            </div>
+            <div class="floating-chip chip-2 glass-card">
+              <span class="chip-dot pink"></span>
+              <span>AJCE · CSE</span>
+            </div>
+            <div class="floating-chip chip-3 glass-card">
+              <span class="chip-dot blue"></span>
+              <span>First Year</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span class="scroll-mouse">
+          <span class="scroll-wheel"></span>
+        </span>
+        <span class="scroll-label">Scroll Down</span>
+      </a>
+    </section>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section id="about" class="section section-pink">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Get to know me</span>
+          <h2 class="section-title">A Little About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-photo-card glass-card reveal">
+            <div class="about-photo-placeholder">
+              <div class="avatar-monogram small">NN</div>
+              <span>Your Photo Here</span>
+            </div>
+            <div class="about-quick-facts">
+              <div class="fact-item">
+                <span class="fact-label">Degree</span>
+                <span class="fact-value">B.Tech in CSE</span>
+              </div>
+              <div class="fact-item">
+                <span class="fact-label">Institution</span>
+                <span class="fact-value">Amal Jyothi College of Engineering</span>
+              </div>
+              <div class="fact-item">
+                <span class="fact-label">Year</span>
+                <span class="fact-value">First Year</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content reveal">
+            <p class="about-lead">
+              I'm a first-year Computer Science and Engineering student driven by curiosity, creativity, and the thrill of turning abstract ideas into working software.
+            </p>
+            <p class="about-body">
+              From writing my first lines of C and Python to designing interactive web experiences, I love exploring how technology solves real-world problems. I'm always eager to learn new tools, collaborate in hackathons, and build projects that make a meaningful difference.
+            </p>
+
+            <div class="about-cards">
+              <div class="mini-card glass-card">
+                <div class="mini-icon lavender">💡</div>
+                <h3>Problem Solver</h3>
+                <p>Enjoy breaking down complex challenges into clean, logical solutions.</p>
+              </div>
+              <div class="mini-card glass-card">
+                <div class="mini-icon blue">🚀</div>
+                <h3>Hackathon Enthusiast</h3>
+                <p>Excited by rapid prototyping, teamwork, and innovation under pressure.</p>
+              </div>
+              <div class="mini-card glass-card">
+                <div class="mini-icon mint">🌱</div>
+                <h3>Continuous Learner</h3>
+                <p>Constantly exploring full-stack web, AI, and data analytics.</p>
+              </div>
+            </div>
+
+            <div class="beyond-coding glass-card">
+              <h3>Beyond Coding</h3>
+              <p class="beyond-subtitle">Editable hobbies &amp; personal interests:</p>
+              <div class="hobby-tags">
+                <span class="hobby-tag">✨ UI/UX &amp; Aesthetic Design</span>
+                <span class="hobby-tag">📚 Reading &amp; Tech Blogs</span>
+                <span class="hobby-tag">🎨 Creative Journaling</span>
+                <span class="hobby-tag">🎧 Music &amp; Podcasts</span>
+                <span class="hobby-tag">🌍 Exploring New Ideas</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EDUCATION SECTION -->
+    <section id="education" class="section section-blue">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Academic Background</span>
+          <h2 class="section-title">My Academic Journey</h2>
+        </div>
+
+        <div class="timeline">
+          <!-- Current Education – College -->
+          <div class="timeline-item reveal">
+            <div class="timeline-dot active"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-header">
+                <span class="timeline-status">Currently Pursuing · First Year</span>
+                <span class="timeline-date">[Start Year – Present]</span>
+              </div>
+              <h3>Amal Jyothi College of Engineering</h3>
+              <p class="timeline-place">Bachelor of Technology (B.Tech) · Computer Science and Engineering</p>
+              <p class="timeline-branch">Location: Kerala, India</p>
+              <div class="timeline-tags">
+                <span>Programming in C</span>
+                <span>Python</span>
+                <span>Web Fundamentals</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Previous Education – School -->
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-header">
+                <span class="timeline-status muted">Completed Classes 10 &amp; 12</span>
+                <span class="timeline-date">[Years Attended]</span>
+              </div>
+              <h3>International Indian School, Riyadh</h3>
+              <p class="timeline-place">Central Board of Secondary Education (CBSE)</p>
+              <p class="timeline-branch">Location: Riyadh, Saudi Arabia</p>
+              <div class="timeline-tags">
+                <span>Class 10 (CBSE)</span>
+                <span>Class 12 (CBSE)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TECHNICAL SKILLS SECTION -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Capabilities &amp; Interests</span>
+          <h2 class="section-title">My Tech Stack</h2>
+        </div>
+
+        <div class="skill-tabs reveal" role="tablist" aria-label="Skill Categories">
+          <button class="tab-btn active" data-category="all" role="tab" aria-selected="true">All</button>
+          <button class="tab-btn" data-category="languages" role="tab" aria-selected="false">Programming Languages</button>
+          <button class="tab-btn" data-category="web" role="tab" aria-selected="false">Web Development</button>
+          <button class="tab-btn" data-category="tools" role="tab" aria-selected="false">Tools</button>
+          <button class="tab-btn" data-category="interests" role="tab" aria-selected="false">Areas of Interest</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Programming Languages -->
+          <div class="skill-card glass-card reveal" data-category="languages">
+            <div class="skill-icon lavender">C</div>
+            <h3>C Programming</h3>
+            <span class="skill-cat">Programming Language</span>
+          </div>
+          <div class="skill-card glass-card reveal" data-category="languages">
+            <div class="skill-icon blue">Py</div>
+            <h3>Python</h3>
+            <span class="skill-cat">Programming Language</span>
+          </div>
+
+          <!-- Web Development -->
+          <div class="skill-card glass-card reveal" data-category="web">
+            <div class="skill-icon pink">&lt;/&gt;</div>
+            <h3>HTML5</h3>
+            <span class="skill-cat">Web Development</span>
+          </div>
+          <div class="skill-card glass-card reveal" data-category="web">
+            <div class="skill-icon lavender">#</div>
+            <h3>CSS3</h3>
+            <span class="skill-cat">Web Development</span>
+          </div>
+          <div class="skill-card glass-card reveal" data-category="web">
+            <div class="skill-icon mint">JS</div>
+            <h3>JavaScript</h3>
+            <span class="skill-cat">Web Development</span>
+          </div>
+
+          <!-- Tools -->
+          <div class="skill-card glass-card reveal" data-category="tools">
+            <div class="skill-icon blue">VS</div>
+            <h3>Visual Studio Code</h3>
+            <span class="skill-cat">Developer Tool</span>
+          </div>
+          <div class="skill-card glass-card reveal" data-category="tools">
+            <div class="skill-icon pink">Git</div>
+            <h3>Git</h3>
+            <span class="skill-cat">Version Control</span>
+          </div>
+          <div class="skill-card glass-card reveal" data-category="tools">
+            <div class="skill-icon lavender">GH</div>
+            <h3>GitHub</h3>
+            <span class="skill-cat">Collaboration</span>
+          </div>
+
+          <!-- Areas of Interest -->
+          <div class="skill-card glass-card reveal" data-category="interests">
+            <div class="skill-icon mint">⚡</div>
+            <h3>Full Stack Development</h3>
+            <span class="skill-cat">Area of Interest</span>
+          </div>
+          <div class="skill-card glass-card reveal" data-category="interests">
+            <div class="skill-icon blue">📊</div>
+            <h3>Data Analytics</h3>
+            <span class="skill-cat">Area of Interest</span>
+          </div>
+          <div class="skill-card glass-card reveal" data-category="interests">
+            <div class="skill-icon lavender">🤖</div>
+            <h3>Artificial Intelligence</h3>
+            <span class="skill-cat">Area of Interest</span>
+          </div>
+          <div class="skill-card glass-card reveal" data-category="interests">
+            <div class="skill-icon pink">🧩</div>
+            <h3>Software Development</h3>
+            <span class="skill-cat">Area of Interest</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PROJECT SHOWCASE SECTION -->
+    <section id="projects" class="section section-pink">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Featured Work</span>
+          <h2 class="section-title">Things I've Built</h2>
+        </div>
+
+        <div class="project-filters reveal" role="tablist" aria-label="Project Categories">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="academic">Academic Projects</button>
+          <button class="filter-btn" data-filter="personal">Personal Projects</button>
+          <button class="filter-btn" data-filter="mini">Mini Projects</button>
+          <button class="filter-btn" data-filter="hackathon">Hackathon Projects</button>
+          <button class="filter-btn" data-filter="future">Future Experiments</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1: eFarm -->
+          <article class="project-card glass-card tilt-card reveal" data-category="hackathon personal" data-project="efarm">
+            <div class="project-preview gradient-lavender-blue">
+              <span class="project-category-badge">Hackathon · Social Impact</span>
+              <div class="preview-placeholder">🌾 eFarm Screenshot Placeholder</div>
+            </div>
+            <div class="project-body">
+              <h3>eFarm</h3>
+              <p>A solution focused on strengthening market linkage and price discovery for farmers.</p>
+              <div class="tech-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>[Add Tech]</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-primary btn-sm view-project-btn" data-project="efarm">View Project</button>
+                <a href="https://github.com/your-username/efarm" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Smart Load Monitoring System -->
+          <article class="project-card glass-card tilt-card reveal" data-category="academic mini" data-project="smart-load">
+            <div class="project-preview gradient-pink-lavender">
+              <span class="project-category-badge">Academic · Hardware/IoT</span>
+              <div class="preview-placeholder">⚡ Smart Load Monitoring Placeholder</div>
+            </div>
+            <div class="project-body">
+              <h3>Smart Load Monitoring System</h3>
+              <p>A system designed to monitor electrical loads and prevent overloading.</p>
+              <div class="tech-tags">
+                <span>C</span>
+                <span>Sensors / IoT</span>
+                <span>[Add Tech]</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-primary btn-sm view-project-btn" data-project="smart-load">View Project</button>
+                <a href="https://github.com/your-username/smart-load-monitoring" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Future Experiment Placeholder -->
+          <article class="project-card glass-card tilt-card reveal" data-category="future" data-project="future-exp">
+            <div class="project-preview gradient-mint-blue">
+              <span class="project-category-badge">Future Experiment</span>
+              <div class="preview-placeholder">✨ Upcoming AI / Web Experiment</div>
+            </div>
+            <div class="project-body">
+              <h3>Upcoming Experiment</h3>
+              <p>Exploring new ideas in Artificial Intelligence, Data Analytics, and Full Stack Development.</p>
+              <div class="tech-tags">
+                <span>Python</span>
+                <span>AI / Web</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-primary btn-sm view-project-btn" data-project="future-exp">View Details</button>
+                <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ACHIEVEMENTS & CERTIFICATIONS SECTION -->
+    <section id="achievements" class="section section-blue">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Recognition &amp; Learning</span>
+          <h2 class="section-title">Milestones &amp; Achievements</h2>
+        </div>
+
+        <div class="achievements-grid">
+          <div class="achievement-card glass-card reveal">
+            <div class="achievement-icon">🏆</div>
+            <span class="achievement-tag">Hackathon</span>
+            <h3>Smart India Hackathon</h3>
+            <p>Editable placeholder for your Smart India Hackathon participation, team role, and problem statement.</p>
+          </div>
+
+          <div class="achievement-card glass-card reveal">
+            <div class="achievement-icon">🚀</div>
+            <span class="achievement-tag">Global Challenge</span>
+            <h3>NASA Space Apps Challenge</h3>
+            <p>Editable placeholder for your NASA Space Apps Challenge participation and project experience.</p>
+          </div>
+
+          <div class="achievement-card glass-card reveal">
+            <div class="achievement-icon">💻</div>
+            <span class="achievement-tag">Competitions</span>
+            <h3>Technical Competitions</h3>
+            <p>Editable placeholder for coding contests, ideathons, and college-level technical competitions.</p>
+          </div>
+
+          <div class="achievement-card glass-card reveal">
+            <div class="achievement-icon">🛠️</div>
+            <span class="achievement-tag">Workshops</span>
+            <h3>Workshops &amp; Seminars</h3>
+            <p>Editable placeholder for hands-on workshops, bootcamps, and tech seminars attended.</p>
+          </div>
+
+          <div class="achievement-card glass-card reveal">
+            <div class="achievement-icon">📜</div>
+            <span class="achievement-tag">Certifications</span>
+            <h3>Online Courses</h3>
+            <p>Editable placeholder for completed online courses and certifications in programming &amp; web dev.</p>
+          </div>
+
+          <div class="achievement-card glass-card reveal">
+            <div class="achievement-icon">⚡</div>
+            <span class="achievement-tag">Hackathons</span>
+            <h3>Hackathon Experiences</h3>
+            <p>Editable placeholder for other hackathons, collaborative builds, and lessons learned.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. GOALS & ASPIRATIONS SECTION -->
+    <section id="goals" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Looking Ahead</span>
+          <h2 class="section-title">Vision &amp; Future Goals</h2>
+        </div>
+
+        <div class="goals-grid">
+          <div class="goal-card glass-card reveal">
+            <span class="goal-number">01</span>
+            <h3>Master Core Foundations</h3>
+            <p>Build strong fundamentals in Data Structures, Algorithms, Python, and Full Stack Web Development.</p>
+          </div>
+          <div class="goal-card glass-card reveal">
+            <span class="goal-number">02</span>
+            <h3>Build Impactful Projects</h3>
+            <p>Create real-world software solutions in AI, Data Analytics, and community-focused applications.</p>
+          </div>
+          <div class="goal-card glass-card reveal">
+            <span class="goal-number">03</span>
+            <h3>Collaborate &amp; Grow</h3>
+            <p>Participate in national hackathons, contribute to open source, and connect with fellow developers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CONTACT SECTION -->
+    <section id="contact" class="section section-pink">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Say Hello</span>
+          <h2 class="section-title">Let's Connect</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info glass-card reveal">
+            <h3>Get in Touch</h3>
+            <p>I'm always open to discussing new projects, hackathon collaborations, or tech ideas. Feel free to reach out!</p>
+            <div class="contact-details">
+              <div class="contact-item">
+                <span class="contact-label">College</span>
+                <span>Amal Jyothi College of Engineering</span>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">Email</span>
+                <a href="mailto:nooha.najeeb@example.com">nooha.najeeb@example.com</a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form glass-card reveal" id="contact-form">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="Enter your email" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p class="form-status" id="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© <span id="year"></span> <strong>Nooha Najeeb</strong> · Dream. Discover. Develop.</p>
+      <p class="footer-sub">B.Tech CSE · Amal Jyothi College of Engineering</p>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-overlay" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-content glass-card">
+      <button class="modal-close" id="modal-close" aria-label="Close project details">&times;</button>
+      <span class="modal-badge" id="modal-badge"></span>
+      <h2 id="modal-title"></h2>
+      <div class="modal-preview" id="modal-preview"></div>
+      <p id="modal-description"></p>
+      <div class="modal-tech" id="modal-tech"></div>
+      <div class="modal-actions">
+        <a id="modal-github" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub Repository</a>
+        <a id="modal-demo" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Live Demo</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
